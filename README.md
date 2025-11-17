@@ -1,6 +1,7 @@
 This is plasmoid which adds menu that lets you turn computer off, log out and so on:
-
-![screenshot](https://github.com/YAndrii27/Corner-Menu/blob/master/screenshot/Screenshot.png?raw=true)
+<p align="center">
+  <img src="https://github.com/YAndrii27/Corner-Menu/blob/master/screenshot/Screenshot.png?raw=true" />
+</p>
 
 ### Motivation
 
